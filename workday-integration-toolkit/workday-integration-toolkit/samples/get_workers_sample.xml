@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wd:Get_Workers_Response xmlns:wd="urn:com.workday/bsvc" wd:version="v42.0">
+  <wd:Response_Data>
+    <wd:Worker>
+      <wd:Worker_Reference>
+        <wd:ID wd:type="Employee_ID">EMP-1001</wd:ID>
+      </wd:Worker_Reference>
+      <wd:Worker_Data>
+        <wd:Personal_Data>
+          <wd:Name_Data>
+            <wd:Legal_Name_Data>
+              <wd:Name_Detail_Data>
+                <wd:First_Name>Aarav</wd:First_Name>
+                <wd:Last_Name>Nair</wd:Last_Name>
+              </wd:Name_Detail_Data>
+            </wd:Legal_Name_Data>
+          </wd:Name_Data>
+          <wd:Contact_Data>
+            <wd:Email_Address_Data>
+              <wd:Email_Address>aarav.nair@example.com</wd:Email_Address>
+            </wd:Email_Address_Data>
+          </wd:Contact_Data>
+        </wd:Personal_Data>
+        <wd:Employment_Data>
+          <wd:Worker_Status_Data>
+            <wd:Active>1</wd:Active>
+            <wd:Hire_Date>2024-03-18</wd:Hire_Date>
+          </wd:Worker_Status_Data>
+          <wd:Worker_Job_Data>
+            <wd:Position_Data>
+              <wd:Job_Profile_Summary_Data>
+                <wd:Job_Profile_Name>Workday Integration Engineer</wd:Job_Profile_Name>
+              </wd:Job_Profile_Summary_Data>
+              <wd:Business_Site_Summary_Data>
+                <wd:Name>Bengaluru - Whitefield</wd:Name>
+              </wd:Business_Site_Summary_Data>
+            </wd:Position_Data>
+          </wd:Worker_Job_Data>
+        </wd:Employment_Data>
+        <wd:Organization_Data>
+          <wd:Worker_Organization_Data>
+            <wd:Organization_Data>
+              <wd:Organization_Type_Reference>
+                <wd:ID wd:type="Organization_Type_ID">COST_CENTER</wd:ID>
+              </wd:Organization_Type_Reference>
+              <wd:Organization_Code>CC-ENG-410</wd:Organization_Code>
+              <wd:Organization_Name>Enterprise HR Tech</wd:Organization_Name>
+            </wd:Organization_Data>
+          </wd:Worker_Organization_Data>
+          <wd:Worker_Organization_Data>
+            <wd:Organization_Data>
+              <wd:Organization_Type_Reference>
+                <wd:ID wd:type="Organization_Type_ID">SUPERVISORY</wd:ID>
+              </wd:Organization_Type_Reference>
+              <wd:Organization_Code>SUP-BLR-01</wd:Organization_Code>
+              <wd:Organization_Name>Platform Integrations Team</wd:Organization_Name>
+            </wd:Organization_Data>
+          </wd:Worker_Organization_Data>
+        </wd:Organization_Data>
+      </wd:Worker_Data>
+    </wd:Worker>
+
+    <wd:Worker>
+      <wd:Worker_Reference>
+        <wd:ID wd:type="Employee_ID">EMP-1002</wd:ID>
+      </wd:Worker_Reference>
+      <wd:Worker_Data>
+        <wd:Personal_Data>
+          <wd:Name_Data>
+            <wd:Legal_Name_Data>
+              <wd:Name_Detail_Data>
+                <wd:First_Name>Meera</wd:First_Name>
+                <wd:Last_Name>Kulkarni</wd:Last_Name>
+              </wd:Name_Detail_Data>
+            </wd:Legal_Name_Data>
+          </wd:Name_Data>
+          <wd:Contact_Data/>
+        </wd:Personal_Data>
+        <wd:Employment_Data>
+          <wd:Worker_Status_Data>
+            <wd:Active>1</wd:Active>
+            <wd:Hire_Date>2025-07-01</wd:Hire_Date>
+          </wd:Worker_Status_Data>
+          <wd:Worker_Job_Data>
+            <wd:Position_Data>
+              <wd:Job_Profile_Summary_Data>
+                <wd:Job_Profile_Name>HRIS Functional Analyst</wd:Job_Profile_Name>
+              </wd:Job_Profile_Summary_Data>
+              <wd:Business_Site_Summary_Data>
+                <wd:Name>Bengaluru - Hybrid</wd:Name>
+              </wd:Business_Site_Summary_Data>
+            </wd:Position_Data>
+          </wd:Worker_Job_Data>
+        </wd:Employment_Data>
+        <wd:Organization_Data>
+          <wd:Worker_Organization_Data>
+            <wd:Organization_Data>
+              <wd:Organization_Type_Reference>
+                <wd:ID wd:type="Organization_Type_ID">COST_CENTER</wd:ID>
+              </wd:Organization_Type_Reference>
+              <wd:Organization_Code>CC-HR-205</wd:Organization_Code>
+              <wd:Organization_Name>People Operations</wd:Organization_Name>
+            </wd:Organization_Data>
+          </wd:Worker_Organization_Data>
+          <wd:Worker_Organization_Data>
+            <wd:Organization_Data>
+              <wd:Organization_Type_Reference>
+                <wd:ID wd:type="Organization_Type_ID">SUPERVISORY</wd:ID>
+              </wd:Organization_Type_Reference>
+              <wd:Organization_Code>SUP-BLR-02</wd:Organization_Code>
+              <wd:Organization_Name>Global HCM Operations</wd:Organization_Name>
+            </wd:Organization_Data>
+          </wd:Worker_Organization_Data>
+        </wd:Organization_Data>
+      </wd:Worker_Data>
+    </wd:Worker>
+
+    <wd:Worker>
+      <wd:Worker_Reference>
+        <wd:ID wd:type="Employee_ID">EMP-1003</wd:ID>
+      </wd:Worker_Reference>
+      <wd:Worker_Data>
+        <wd:Personal_Data>
+          <wd:Name_Data>
+            <wd:Legal_Name_Data>
+              <wd:Name_Detail_Data>
+                <wd:First_Name>Rohan</wd:First_Name>
+                <wd:Last_Name>Desai</wd:Last_Name>
+              </wd:Name_Detail_Data>
+            </wd:Legal_Name_Data>
+          </wd:Name_Data>
+          <wd:Contact_Data>
+            <wd:Email_Address_Data>
+              <wd:Email_Address>rohan.desai@example.com</wd:Email_Address>
+            </wd:Email_Address_Data>
+          </wd:Contact_Data>
+        </wd:Personal_Data>
+        <wd:Employment_Data>
+          <wd:Worker_Status_Data>
+            <wd:Active>0</wd:Active>
+            <wd:Hire_Date>2022-01-10</wd:Hire_Date>
+            <wd:Termination_Date>2026-11-30</wd:Termination_Date>
+          </wd:Worker_Status_Data>
+          <wd:Worker_Job_Data>
+            <wd:Position_Data>
+              <wd:Job_Profile_Summary_Data>
+                <wd:Job_Profile_Name>Senior Systems Analyst</wd:Job_Profile_Name>
+              </wd:Job_Profile_Summary_Data>
+              <wd:Business_Site_Summary_Data>
+                <wd:Name>Bengaluru - Whitefield</wd:Name>
+              </wd:Business_Site_Summary_Data>
+            </wd:Position_Data>
+          </wd:Worker_Job_Data>
+        </wd:Employment_Data>
+        <wd:Organization_Data>
+          <wd:Worker_Organization_Data>
+            <wd:Organization_Data>
+              <wd:Organization_Type_Reference>
+                <wd:ID wd:type="Organization_Type_ID">COST_CENTER</wd:ID>
+              </wd:Organization_Type_Reference>
+              <wd:Organization_Code>CC-ENG-410</wd:Organization_Code>
+              <wd:Organization_Name>Enterprise HR Tech</wd:Organization_Name>
+            </wd:Organization_Data>
+          </wd:Worker_Organization_Data>
+        </wd:Organization_Data>
+      </wd:Worker_Data>
+    </wd:Worker>
+  </wd:Response_Data>
+</wd:Get_Workers_Response>

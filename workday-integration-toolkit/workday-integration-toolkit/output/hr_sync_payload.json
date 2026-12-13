@@ -1,0 +1,26 @@
+{
+  "source": "Workday_Core_HCM",
+  "workers": [
+    {
+      "employeeId": "EMP-1001",
+      "fullName": "Aarav Nair",
+      "email": "aarav.nair@example.com",
+      "costCenter": "CC-ENG-410",
+      "active": true
+    },
+    {
+      "employeeId": "EMP-1002",
+      "fullName": "Meera Kulkarni",
+      "email": null,
+      "costCenter": "CC-HR-205",
+      "active": true
+    },
+    {
+      "employeeId": "EMP-1003",
+      "fullName": "Rohan Desai",
+      "email": "rohan.desai@example.com",
+      "costCenter": "CC-ENG-410",
+      "active": false
+    }
+  ]
+}
